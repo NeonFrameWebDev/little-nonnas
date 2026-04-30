@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1A110A">
+<title>Little Nonna's | Italian-American, Midtown Village, Philadelphia</title>
+<meta name="description" content="Sunday gravy, fontina-stuffed meatballs, and a chef's counter on Locust Street. Dinner nightly 5 to 10. Little Nonna's, 1234 Locust St, Philadelphia.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Little Nonna's">
+<link rel="canonical" href="https://neonframewebdev.github.io/little-nonnas/">
+<meta property="og:type" content="restaurant">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Little Nonna's | Philadelphia Italian-American">
+<meta property="og:description" content="Sunday gravy, fontina-stuffed meatballs, and a chef's counter on Locust Street. Dinner nightly 5 to 10.">
+<meta property="og:image" content="https://neonframewebdev.github.io/little-nonnas/assets/dish_4.jpg">
+<meta property="og:image:alt" content="Large shell with lamb ragu on vintage rose-print china at Little Nonna's, Philadelphia">
+<meta property="og:url" content="https://neonframewebdev.github.io/little-nonnas/">
+<meta property="og:site_name" content="Little Nonna's">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Little Nonna's | Philadelphia Italian-American">
+<meta name="twitter:description" content="Sunday gravy, fontina-stuffed meatballs, and a chef's counter on Locust Street.">
+<meta name="twitter:image" content="https://neonframewebdev.github.io/little-nonnas/assets/dish_4.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="assets/dish_4.jpg" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Lato:wght@400;700&display=swap" as="style">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Lato:wght@400;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Lato:wght@400;700&display=swap"></noscript>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "@id": "https://neonframewebdev.github.io/little-nonnas/#restaurant",
+  "name": "Little Nonna's",
+  "image": "https://neonframewebdev.github.io/little-nonnas/assets/dish_4.jpg",
+  "servesCuisine": ["Italian-American", "Italian"],
+  "priceRange": "$$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1234 Locust Street",
+    "addressLocality": "Philadelphia",
+    "addressRegion": "PA",
+    "postalCode": "19107",
+    "addressCountry": "US"
+  },
+  "telephone": "+1-215-546-2100",
+  "email": "littlenonnas@yahoo.com",
+  "url": "https://neonframewebdev.github.io/little-nonnas/",
+  "hasMap": "https://maps.google.com/?q=1234+Locust+St+Philadelphia+PA+19107",
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "17:00",
+      "closes": "22:00"
+    }
+  ],
+  "acceptsReservations": "https://www.opentable.com/booking/restref/availability"
+}
+</script>
+</head>
+<body>
+
+<!-- Loader -->
+<div id="loader" class="loader" aria-hidden="true">
+  <div class="loader__inner">
+    <span class="loader__wordmark">Little Nonna's</span>
+    <div class="loader__rule"></div>
+  </div>
+</div>
+
+<!-- Nav -->
+<nav id="nav" class="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav__inner">
+    <a href="#top" class="nav__logo" aria-label="Little Nonna's home">
+      <span class="nav__logo-text">Little Nonna's</span>
+    </a>
+    <div class="nav__links" role="list">
+      <a href="#menu" class="nav__link" role="listitem">Menu</a>
+      <a href="#story" class="nav__link" role="listitem">Our Story</a>
+      <a href="#counter" class="nav__link" role="listitem">The Counter</a>
+      <a href="https://www.opentable.com/booking/restref/availability" class="btn btn--gold nav__cta" target="_blank" rel="noopener">Reserve</a>
+    </div>
+    <button id="menuBtn" class="nav__burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile menu overlay -->
+<div id="mobileMenu" class="mobile-menu" inert role="dialog" aria-modal="true" aria-label="Navigation menu">
+  <button id="menuClose" class="mobile-menu__close" aria-label="Close menu">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <line x1="4" y1="4" x2="20" y2="20" stroke="currentColor" stroke-width="1.5"/>
+      <line x1="20" y1="4" x2="4" y2="20" stroke="currentColor" stroke-width="1.5"/>
+    </svg>
+  </button>
+  <nav class="mobile-menu__links" aria-label="Mobile navigation">
+    <a href="#menu" class="mobile-menu__link">Menu</a>
+    <a href="#story" class="mobile-menu__link">Our Story</a>
+    <a href="#counter" class="mobile-menu__link">The Counter</a>
+    <a href="#visit" class="mobile-menu__link">Visit</a>
+  </nav>
+  <a href="https://www.opentable.com/booking/restref/availability" class="btn btn--gold mobile-menu__reserve" target="_blank" rel="noopener">Reserve a Table</a>
+</div>
+
+<!-- Hero -->
+<section id="top" class="hero" aria-label="Hero">
+  <div class="hero__bg" role="img" aria-label="Large shell with lamb ragu on vintage rose-print china"></div>
+  <div class="hero__overlay"></div>
+  <div class="hero__content">
+    <h1 class="hero__headline display-1">Your nonna didn't have to be Italian.</h1>
+    <p class="hero__sub">Sunday gravy, fontina-stuffed meatballs, and a chef's counter on Locust Street. Dinner every night, 5 to 10.</p>
+    <div class="hero__actions">
+      <a href="https://www.opentable.com/booking/restref/availability" class="btn btn--gold" target="_blank" rel="noopener">Reserve a Table</a>
+      <a href="https://order.online/business/little-nonnas-116274" class="btn btn--ghost" target="_blank" rel="noopener">Order Online</a>
+    </div>
+  </div>
+  <div class="hero__scroll" aria-hidden="true">
+    <span class="hero__scroll-label">Scroll</span>
+    <svg width="12" height="8" viewBox="0 0 12 8" fill="none" aria-hidden="true">
+      <path d="M1 1L6 7L11 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+    </svg>
+  </div>
+</section>
+
+<!-- Story / About -->
+<section id="story" class="story reveal" aria-label="Our story">
+  <div class="story__inner wrap">
+    <div class="story__copy">
+      <p class="eyebrow">Midtown Village, Philadelphia</p>
+      <div class="ornamental-rule ornamental-rule--left"></div>
+      <h2 class="display-2">The one that feels like home.</h2>
+      <p class="story__body">Marcie Turney and Valerie Safran have been feeding Midtown Village since 2002. Little Nonna's is the one that feels like home.</p>
+      <p class="story__body">The menu is Italian-American without apology. Red-check tablecloths. Vintage china. Copper pots hanging over the open kitchen. The Sunday Gravy runs until it runs out, which it does, most nights.</p>
+      <p class="story__body">You can book the dining room or take your chances at the chef's counter. We'd take the counter.</p>
+    </div>
+    <div class="story__photo">
+      <img src="assets/staff_2.jpg" alt="Marcie Turney and Valerie Safran laughing at the chef's counter" loading="lazy" width="720" height="960">
+    </div>
+  </div>
+</section>
+
+<!-- Sunday Gravy callout -->
+<section class="gravy reveal" aria-label="Sunday gravy">
+  <div class="gravy__bg" role="img" aria-label="Sunday ragu slow-braised sauce"></div>
+  <div class="gravy__overlay"></div>
+  <div class="gravy__content wrap">
+    <h2 class="gravy__headline display-1">Made daily. Gone when it's gone.</h2>
+    <p class="gravy__sub">The Sunday Gravy runs until it runs out. Get here.</p>
+    <a href="https://www.opentable.com/booking/restref/availability" class="btn btn--ghost-gold" target="_blank" rel="noopener">Reserve Before It Runs Out</a>
+  </div>
+</section>
+
+<!-- Menu Sampler -->
+<section id="menu" class="menu-section reveal" aria-label="Signature dishes">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="display-2 display-2--italic">A taste of what's waiting.</h2>
+      <a href="https://littlenonnasphilly.com/menus/DINNER_MENU_5_6_25.pdf" class="menu-full-link" target="_blank" rel="noopener">View the Full Menu
+        <svg width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true">
+          <path d="M8 1L13 5L8 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="1" y1="5" x2="13" y2="5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+  <div class="dish-track-wrap">
+    <div class="dish-track" role="list">
+
+      <article class="dish" role="listitem">
+        <div class="dish__img-wrap">
+          <img src="assets/dish_1.jpg" alt="Spaghetti and meatballs in Sunday tomato sauce" loading="lazy" width="480" height="480">
+        </div>
+        <div class="dish__info">
+          <h3 class="dish__name">Spaghetti and Meatballs</h3>
+          <p class="dish__desc">Fontina-stuffed meatballs in Sunday tomato sauce. The reason people keep coming back.</p>
+        </div>
+      </article>
+
+      <article class="dish" role="listitem">
+        <div class="dish__img-wrap">
+          <img src="assets/dish_4.jpg" alt="Large shell with lamb ragu on vintage rose-print china" loading="lazy" width="480" height="480">
+        </div>
+        <div class="dish__info">
+          <h3 class="dish__name">Large Shell with Lamb Ragu</h3>
+          <p class="dish__desc">One shell. Serious ragu. Order it.</p>
+        </div>
+      </article>
+
+      <article class="dish" role="listitem">
+        <div class="dish__img-wrap">
+          <img src="assets/dish_3.jpg" alt="Crab pasta, linguine-style" loading="lazy" width="480" height="480">
+        </div>
+        <div class="dish__info">
+          <h3 class="dish__name">Crab Pasta</h3>
+          <p class="dish__desc">Linguine-style, summery, the other reason to come in summer.</p>
+        </div>
+      </article>
+
+      <article class="dish" role="listitem">
+        <div class="dish__img-wrap">
+          <img src="assets/dish_2.jpg" alt="Gigi's Antipasto charcuterie board" loading="lazy" width="480" height="480">
+        </div>
+        <div class="dish__info">
+          <h3 class="dish__name">Gigi's Antipasto</h3>
+          <p class="dish__desc">Charcuterie, olives, and cheese on a board. The right way to start.</p>
+        </div>
+      </article>
+
+      <article class="dish" role="listitem">
+        <div class="dish__img-wrap">
+          <img src="assets/dish_7.jpg" alt="Negroni cocktails in rocks glasses" loading="lazy" width="480" height="480">
+        </div>
+        <div class="dish__info">
+          <h3 class="dish__name">Negroni</h3>
+          <p class="dish__desc">The right cocktail for this room.</p>
+        </div>
+      </article>
+
+      <article class="dish" role="listitem">
+        <div class="dish__img-wrap">
+          <img src="assets/dish_5.jpg" alt="House-made cannoli" loading="lazy" width="480" height="480">
+        </div>
+        <div class="dish__info">
+          <h3 class="dish__name">Cannoli</h3>
+          <p class="dish__desc">House-made. Don't skip it.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="menu-cta-row">
+      <a href="https://littlenonnasphilly.com/menus/DINNER_MENU_5_6_25.pdf" class="text-link" target="_blank" rel="noopener">
+        View the Full Menu
+        <svg width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true">
+          <path d="M8 1L13 5L8 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="1" y1="5" x2="13" y2="5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Chef's Counter -->
+<section id="counter" class="counter reveal" aria-label="The chef's counter">
+  <div class="counter__photo">
+    <img src="assets/interior_1.jpg" alt="Chef's counter with teal Tolix stools, copper pans hanging overhead, and red ceiling" loading="lazy" width="960" height="720">
+  </div>
+  <div class="counter__copy">
+    <span class="counter__pill">First Come, First Served</span>
+    <h2 class="display-2">The chef's counter.</h2>
+    <p class="counter__body">Forty seats inside, forty more in the garden out back. Fairy lights strung overhead, a clothesline draped over the patio. The chef's counter seats you at the kitchen -- first come, first served, and worth getting there early.</p>
+    <p class="counter__body">This is not a big reservation. This is a Tuesday night that feels like Sunday dinner.</p>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section class="gallery reveal" aria-label="The room and the table">
+  <div class="wrap">
+    <h2 class="gallery__heading display-2--italic">The Room and the Table</h2>
+  </div>
+  <div class="gallery__grid" id="galleryGrid">
+    <figure class="gallery__item" data-caption="Little Nonna's, Philadelphia">
+      <img src="assets/interior_2.jpg" alt="Overhead view of Sunday dinner tablescape with shared plates and red wine" loading="lazy" width="800" height="600">
+    </figure>
+    <figure class="gallery__item" data-caption="Fusilli with Sweet 100 Tomatoes">
+      <img src="assets/dish_9.jpg" alt="Fusilli with sweet 100 tomatoes" loading="lazy" width="600" height="800">
+    </figure>
+    <figure class="gallery__item" data-caption="Heirloom Tomato Bruschetta">
+      <img src="assets/dish_11.jpg" alt="Heirloom tomato bruschetta" loading="lazy" width="600" height="800">
+    </figure>
+    <figure class="gallery__item" data-caption="Chicken Parm Sandwich">
+      <img src="assets/dish_8.jpg" alt="Chicken parm hero sandwich" loading="lazy" width="800" height="600">
+    </figure>
+    <figure class="gallery__item" data-caption="Stuffed Shells">
+      <img src="assets/dish_10.jpg" alt="Stuffed shells preparation in the kitchen" loading="lazy" width="600" height="800">
+    </figure>
+    <figure class="gallery__item" data-caption="Crab Pasta">
+      <img src="assets/dish_3.jpg" alt="Crab pasta linguine-style" loading="lazy" width="800" height="600">
+    </figure>
+    <figure class="gallery__item" data-caption="Spaghetti and Meatballs">
+      <img src="assets/dish_1.jpg" alt="Spaghetti and meatballs on vintage floral china" loading="lazy" width="600" height="800">
+    </figure>
+    <figure class="gallery__item" data-caption="Little Nonna's, Philadelphia">
+      <img src="assets/interior_1.jpg" alt="Chef's counter with teal stools and copper pans" loading="lazy" width="800" height="600">
+    </figure>
+    <figure class="gallery__item" data-caption="Little Nonna's, Philadelphia">
+      <img src="assets/logo_signage.jpg" alt="Little Nonna's gold script wordmark on storefront window" loading="lazy" width="600" height="800">
+    </figure>
+  </div>
+  <p class="gallery__credit">Photography: Jason Varney</p>
+</section>
+
+<!-- Lightbox -->
+<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+  <button id="lightboxClose" class="lightbox__close" aria-label="Close photo viewer">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <line x1="4" y1="4" x2="20" y2="20" stroke="currentColor" stroke-width="1.5"/>
+      <line x1="20" y1="4" x2="4" y2="20" stroke="currentColor" stroke-width="1.5"/>
+    </svg>
+  </button>
+  <div class="lightbox__img-wrap">
+    <img id="lightboxImg" src="" alt="" class="lightbox__img">
+  </div>
+  <p id="lightboxCaption" class="lightbox__caption"></p>
+</div>
+
+<!-- Reviews -->
+<section class="reviews reveal" aria-label="What guests say">
+  <div class="wrap">
+    <h2 class="section-title display-2">What guests say.</h2>
+    <div class="reviews__grid">
+
+      <div class="review-card">
+        <blockquote class="review-card__quote">
+          "My wife and I have made it a tradition to celebrate our anniversary at Little Nonna's every year, and we're consistently amazed by the exceptional service and outstanding quality of the food."
+        </blockquote>
+        <cite class="review-card__attr">Google reviewer</cite>
+      </div>
+
+      <div class="review-card review-card--stat">
+        <div class="review-card__num">4.7</div>
+        <div class="review-card__stars" aria-label="4.7 out of 5 stars">
+          <svg width="80" height="14" viewBox="0 0 80 14" fill="none" aria-hidden="true">
+            <path d="M7 1l1.5 4H14L9.5 8l2 4.5L7 10l-4.5 2.5 2-4.5L0 5h5.5z" fill="#C49A2A"/>
+            <path d="M23 1l1.5 4H30l-4.5 3 2 4.5L23 10l-4.5 2.5 2-4.5L16 5h5.5z" fill="#C49A2A"/>
+            <path d="M39 1l1.5 4H46l-4.5 3 2 4.5L39 10l-4.5 2.5 2-4.5L32 5h5.5z" fill="#C49A2A"/>
+            <path d="M55 1l1.5 4H62l-4.5 3 2 4.5L55 10l-4.5 2.5 2-4.5L48 5h5.5z" fill="#C49A2A"/>
+            <path d="M71 1l1.5 4H78l-4.5 3 2 4.5L71 10l-4.5 2.5 2-4.5L64 5h5.5z" fill="#C49A2A" opacity="0.45"/>
+          </svg>
+        </div>
+        <p class="review-card__label">2,768 OpenTable reviews</p>
+      </div>
+
+      <div class="review-card review-card--stat">
+        <div class="review-card__num">4.5</div>
+        <div class="review-card__stars" aria-label="4.5 out of 5 stars">
+          <svg width="80" height="14" viewBox="0 0 80 14" fill="none" aria-hidden="true">
+            <path d="M7 1l1.5 4H14L9.5 8l2 4.5L7 10l-4.5 2.5 2-4.5L0 5h5.5z" fill="#C49A2A"/>
+            <path d="M23 1l1.5 4H30l-4.5 3 2 4.5L23 10l-4.5 2.5 2-4.5L16 5h5.5z" fill="#C49A2A"/>
+            <path d="M39 1l1.5 4H46l-4.5 3 2 4.5L39 10l-4.5 2.5 2-4.5L32 5h5.5z" fill="#C49A2A"/>
+            <path d="M55 1l1.5 4H62l-4.5 3 2 4.5L55 10l-4.5 2.5 2-4.5L48 5h5.5z" fill="#C49A2A"/>
+            <path d="M71 1l1.5 4H78l-4.5 3 2 4.5L71 10l-4.5 2.5 2-4.5L64 5h5.5z" fill="#C49A2A" opacity="0.25"/>
+          </svg>
+        </div>
+        <p class="review-card__label">1,757 Google reviews</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Private Events -->
+<section class="events reveal" aria-label="Private events">
+  <div class="events__bg-photo" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="events__inner">
+      <p class="eyebrow">Private Events</p>
+      <h2 class="display-2">Bring the whole family.</h2>
+      <p class="events__body">Little Nonna's has a private event space. If you're planning a dinner, a birthday, or a family occasion, ask us about it.</p>
+      <div class="events__actions">
+        <a href="https://littlenonnasphilly.com/menus/LNonnasPrivateEventSpace.pdf" class="btn btn--gold" target="_blank" rel="noopener">Download Event Brochure</a>
+        <a href="mailto:littlenonnas@yahoo.com" class="btn btn--ghost-dark">Email Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact / Visit -->
+<section id="visit" class="visit reveal" aria-label="Visit us">
+  <div class="wrap">
+    <div class="visit__grid">
+      <div class="visit__info">
+        <h2 class="display-2 display-2--light">Come find us.</h2>
+        <div class="visit__details">
+          <div class="visit__detail-group">
+            <p class="visit__label">Address</p>
+            <p class="visit__value">1234 Locust St<br>Philadelphia, PA 19107</p>
+          </div>
+          <div class="visit__detail-group">
+            <p class="visit__label">Hours</p>
+            <p class="visit__value">Monday through Sunday<br>5 PM to 10 PM</p>
+          </div>
+          <div class="visit__detail-group">
+            <p class="visit__label">Phone</p>
+            <p class="visit__value"><a href="tel:+12155462100">(215) 546-2100</a></p>
+          </div>
+          <p class="visit__garden-note">Garden and chef's counter are first-come, first-served. Indoor dining available by reservation.</p>
+          <p class="visit__range">Dinner from $30 to $40 per person</p>
+        </div>
+        <div class="visit__cta-stack">
+          <a href="https://www.opentable.com/booking/restref/availability" class="btn btn--gold" target="_blank" rel="noopener">Reserve on OpenTable</a>
+          <a href="https://order.online/business/little-nonnas-116274" class="btn btn--ghost-gold" target="_blank" rel="noopener">Order Online</a>
+          <a href="https://safranturneyhospitality.bigcartel.com/" class="btn btn--ghost-gold btn--sm" target="_blank" rel="noopener">Gift Cards</a>
+        </div>
+      </div>
+      <div class="visit__map">
+        <iframe
+          title="Little Nonna's location map"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3058.278!2d-75.163!3d39.949!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c6c62595113bbd%3A0x82d2c07a869cbefa!2sLittle%20Nonna's!5e0!3m2!1sen!2sus!4v1"
+          width="100%"
+          height="100%"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          aria-label="Google Maps showing Little Nonna's location at 1234 Locust Street, Philadelphia">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer" role="contentinfo">
+  <div class="footer__top-rule" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <span class="footer__logo">Little Nonna's</span>
+        <p class="footer__tagline">Sunday dinner, any night of the week.</p>
+        <p class="footer__hours">Dinner nightly, 5pm to 10pm.</p>
+      </div>
+      <nav class="footer__links" aria-label="Footer navigation">
+        <a href="#menu" class="footer__link">Menu</a>
+        <a href="#story" class="footer__link">Our Story</a>
+        <a href="#counter" class="footer__link">The Counter</a>
+        <a href="#visit" class="footer__link">Visit</a>
+        <a href="https://littlenonnasphilly.com/menus/LNonnasPrivateEventSpace.pdf" class="footer__link" target="_blank" rel="noopener">Private Events</a>
+        <a href="https://culinaryagents.com/groups/78-Safran-Turney-Hospitality" class="footer__link" target="_blank" rel="noopener">Careers</a>
+      </nav>
+      <div class="footer__social">
+        <p class="footer__social-label">Follow Along</p>
+        <a href="https://www.instagram.com/littlenonnas/" class="footer__social-link" target="_blank" rel="noopener" aria-label="Little Nonna's on Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none"/>
+          </svg>
+          @littlenonnas
+        </a>
+        <a href="https://twitter.com/marcieturney" class="footer__social-link" target="_blank" rel="noopener" aria-label="Marcie Turney on Twitter">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/>
+          </svg>
+          @marcieturney
+        </a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p class="footer__copy">Little Nonna's, 1234 Locust St, Philadelphia &copy; 2026</p>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js" type="module"></script>
+</body>
+</html>
